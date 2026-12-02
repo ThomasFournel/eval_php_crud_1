@@ -1,0 +1,22 @@
+CREATE DATABASE IF NOT EXISTS `fitness_club`
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+USE `fitness_club`;
+
+CREATE TABLE IF NOT EXISTS `coaches` (
+`id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
+`full_name` VARCHAR(100) NOT NULL,
+`specialty` VARCHAR(100) NOT NULL,
+PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `courses` (
+`id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
+`title` VARCHAR(150) NOT NULL,
+`room` VARCHAR(50) NOT NULL,
+`duration_minutes` INT UNSIGNED NOT NULL,
+`is_active` TINYINT(1) NOT NULL DEFAULT 1,
+`coach_id` INT UNSIGNED NOT NULL,
+PRIMARY KEY (`id`),
+CONSTRAINT `fk_course_coach` FOREIGN KEY (`coach_id`) REFERENCES `coach` (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
