@@ -25,7 +25,7 @@
 <?php
 renderTemplate('default', [
 	'title' => 'Ajouter un nouveau cours',
-	'css' => 'coursesRegistration',
+	'css' => 'coaches',
 	'content' => ob_get_clean(),
 ]);
 ?>

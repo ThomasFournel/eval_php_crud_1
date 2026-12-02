@@ -31,7 +31,7 @@
 <?php
 renderTemplate('default', [
 	'title' => 'Modification d\'un coach',
-	'css' => 'coachRegistration',
+	'css' => 'coaches',
 	'content' => ob_get_clean(),
 ]);
 ?>

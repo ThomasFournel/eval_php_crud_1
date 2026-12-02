@@ -48,7 +48,7 @@
 <?php
 renderTemplate('default', [
 	'title' => 'Ajouter un nouveau coach',
-	'css' => 'coachRegistration',
+	'css' => 'courses',
 	'content' => ob_get_clean(),
 ]);
 ?>

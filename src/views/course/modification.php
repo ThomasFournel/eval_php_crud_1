@@ -31,7 +31,7 @@
 <?php
 renderTemplate('default', [
 	'title' => 'Midification d\'un cour',
-	'css' => 'coursesRegistration',
+	'css' => 'courses',
 	'content' => ob_get_clean(),
 ]);
 ?>
