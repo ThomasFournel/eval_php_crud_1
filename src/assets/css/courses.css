@@ -1,0 +1,29 @@
+#courseContainer {
+    display: grid;
+    width: 90%;
+    margin: 1rem auto;
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 1rem;
+    column-gap: 2rem;
+}
+.courseCard {
+    padding: 1rem;
+    background-color: #333;
+
+    .courseCard__buttonContainer {
+        margin-top: 0.3rem;
+        display: flex;
+        justify-content: space-between;
+
+        a {
+            text-decoration: none;
+        }
+
+        .courseCard__button-modify {
+            color: #086fc9;
+        }
+        .courseCard__button-delete {
+            color: #c90808;
+        }
+    }
+}
